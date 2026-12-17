@@ -105,7 +105,8 @@ gtag('config', 'G-CDT8FK2DL2');`,
     ],
 
     footer: {
-      message: "MIT Licensed — Wael Alghamdi",
+      message:
+        'MIT Licensed — <a href="https://waelalghamdi.sa" target="_blank" rel="noopener">Wael Alghamdi</a>',
       copyright: "Digital Government Authority (DGA) design patterns",
     },
 
